@@ -29,6 +29,14 @@
         "package_name": "com.asekage.cosmiccrystal",
         "sha256_cert_fingerprints": ["8E:53:8C:FD:8D:F3:E0:9C:D9:7C:E7:3C:A4:27:25:02:4D:93:D8:9F:47:7B:E1:45:EA:BD:AC:98:19:EA:57:13"]
       }
+    },
+      {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.asekage.honeymoney",
+        "sha256_cert_fingerprints": ["B2:A4:66:90:A0:38:EB:98:01:89:BD:42:6A:AE:EF:64:DF:B1:93:3B:7E:9E:33:30:5E:58:0A:C6:B2:24:79:46"]
+      }
     }]
 
 
