@@ -37,7 +37,16 @@
         "package_name": "io.github.asekage.honeymoney",
         "sha256_cert_fingerprints": ["B2:A4:66:90:A0:38:EB:98:01:89:BD:42:6A:AE:EF:64:DF:B1:93:3B:7E:9E:33:30:5E:58:0A:C6:B2:24:79:46"]
       }
+    },
+      {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.asekage.barmanbasic",
+        "sha256_cert_fingerprints": ["22:56:97:83:73:53:68:85:DB:B3:B8:B6:A8:A0:9B:21:4A:F9:3E:BC:47:F6:40:6E:C4:59:A6:98:EF:6B:37:F7"]
+      }
     }]
+
 
 
 
